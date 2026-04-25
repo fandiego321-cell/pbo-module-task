@@ -1,0 +1,14 @@
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\bin\Debug\net10.0\TokoProdukDiego.exe
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\bin\Debug\net10.0\TokoProdukDiego.deps.json
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\bin\Debug\net10.0\TokoProdukDiego.runtimeconfig.json
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\bin\Debug\net10.0\TokoProdukDiego.dll
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\bin\Debug\net10.0\TokoProdukDiego.pdb
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\TokoProdukDiego.GeneratedMSBuildEditorConfig.editorconfig
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\TokoProdukDiego.AssemblyInfoInputs.cache
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\TokoProdukDiego.AssemblyInfo.cs
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\TokoProdukDiego.csproj.CoreCompileInputs.cache
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\TokoProdukDiego.dll
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\refint\TokoProdukDiego.dll
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\TokoProdukDiego.pdb
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\TokoProdukDiego.genruntimeconfig.cache
+D:\Perkuliahan\Perkuliahan S2\Tugas\PBO\Pr\TokoProdukDiego\TokoProdukDiego\obj\Debug\net10.0\ref\TokoProdukDiego.dll
